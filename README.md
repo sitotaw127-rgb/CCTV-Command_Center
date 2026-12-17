@@ -7,3 +7,5 @@ Key Features
 * Instant Telegram Alerts: Automatically notifies IT administrators via Telegram Bot API whenever a camera goes offline, with built-in duplicate-alert suppression and one-click alert testing.
 * Persistent Auto-Save Configuration: Automatically saves and reloads NVR IP, Username, Bot Token, Chat ID, and scan interval locally in `cctv_config.json`.
 * CSV Offline Report Export: Exports a timestamped CSV report of all offline cameras for maintenance tracking.
+## Application Preview
+![CCTV Command Center Screenshot](Screenshot.png)
